@@ -1,0 +1,466 @@
+{
+  "Alang Alang Lebar": {
+    "Alang Alang Lebar": {
+      "Latitude": "-2.9177252806543237",
+      "Longitude": "104.6895107619224"
+    },
+    "Karya Baru": {
+      "Latitude": "-2.940362642630845",
+      "Longitude": "104.71237700949251"
+    },
+    "Srijaya": {
+      "Latitude": "-2.952551478562029",
+      "Longitude": "104.72456635828746"
+    },
+    "Talang Kelapa": {
+      "Latitude": "-2.947648298873375",
+      "Longitude": "104.69115509068195"
+    }
+  },
+  "Bukit Kecil": {
+    "19 Ilir": {
+      "Latitude": "-2.990291273268312",
+      "Longitude": "104.75985574988914"
+    },
+    "22 Ilir": {
+      "Latitude": "-2.9911523979187393",
+      "Longitude": "104.75690065677298"
+    },
+    "23 Ilir": {
+      "Latitude": "-2.9878971961543073",
+      "Longitude": "104.75504514207546"
+    },
+    "24 Ilir": {
+      "Latitude": "-2.9830642885605414",
+      "Longitude": "104.75342982329346"
+    },
+    "26 Ilir": {
+      "Latitude": "-2.9857952056952115",
+      "Longitude": "104.74913450031028"
+    },
+    "Talang Semut": {
+      "Latitude": "-2.9902461478073263",
+      "Longitude": "104.74930221974762"
+    }
+  },
+  "Gandus": {
+    "36 Ilir": {
+      "Latitude": "-3.01104278922773",
+      "Longitude": "104.74452241137965"
+    },
+    "Gandus": {
+      "Latitude": "-2.996037573947447",
+      "Longitude": "104.68196236613454"
+    },
+    "Karang Anyar": {
+      "Latitude": "-3.0170501410097046",
+      "Longitude": "104.73562813607174"
+    },
+    "Karang Jaya": {
+      "Latitude": "-3.011793618564198",
+      "Longitude": "104.720751650296"
+    },
+    "Pulo Kerto": {
+      "Latitude": "-3.018675829919985",
+      "Longitude": "104.6583099346771"
+    }
+  },
+  "Ilir Barat I": {
+    "26 Ilir I": {
+      "Latitude": "-2.9856171622397483",
+      "Longitude": "104.74007125133045"
+    },
+    "Bukit Baru": {
+      "Latitude": "-2.96926832786788",
+      "Longitude": "104.67549930641417"
+    },
+    "Bukit Lama": {
+      "Latitude": "-2.998048410811421",
+      "Longitude": "104.72668271052578"
+    },
+    "Demang Lebar Daun": {
+      "Latitude": "-2.972190109132953",
+      "Longitude": "104.72540104340845"
+    },
+    "Lorok Pakjo": {
+      "Latitude": "-2.9767769224698952",
+      "Longitude": "104.73526470293803"
+    },
+    "Siring Agung": {
+      "Latitude": "-2.9659025595433377",
+      "Longitude": "104.7185677152155"
+    }
+  },
+  "Ilir Barat II": {
+    "27 Ilir": {
+      "Latitude": "-2.9931520905787323",
+      "Longitude": "104.75502598587576"
+    },
+    "28 Ilir": {
+      "Latitude": "-2.9949376038468216",
+      "Longitude": "104.7552454223977"
+    },
+    "29 Ilir": {
+      "Latitude": "-2.9949638434095363",
+      "Longitude": "104.7516805386303"
+    },
+    "30 Ilir": {
+      "Latitude": "-2.9950898515274247",
+      "Longitude": "104.74539796461391"
+    },
+    "32 Ilir": {
+      "Latitude": "-2.9995981670737564",
+      "Longitude": "104.74489587379304"
+    },
+    "35 Ilir": {
+      "Latitude": "-3.004685061662016",
+      "Longitude": "104.74394999483616"
+    },
+    "Kemang Manis": {
+      "Latitude": "-2.9942485738100686",
+      "Longitude": "104.73621950747975"
+    }
+  },
+  "Ilir Timur I": {
+    "13 Ilir": {
+      "Latitude": "-2.984694062258157",
+      "Longitude": "104.76747771948652"
+    },
+    "14 Ilir": {
+      "Latitude": "-2.983364629045738",
+      "Longitude": "104.76545396161356"
+    },
+    "15 Ilir": {
+      "Latitude": "-2.9810904874487107",
+      "Longitude": "104.76245232986781"
+    },
+    "16 Ilir": {
+      "Latitude": "-2.987750418778063",
+      "Longitude": "104.76435080883891"
+    },
+    "17 Ilir": {
+      "Latitude": "-2.9808422713684024",
+      "Longitude": "104.7586464975821"
+    },
+    "18 Ilir": {
+      "Latitude": "-2.9849240487621245",
+      "Longitude": "104.7590488552039"
+    },
+    "20 Ilir I": {
+      "Latitude": "-2.974217216700495",
+      "Longitude": "104.75670954667993"
+    },
+    "20 Ilir III": {
+      "Latitude": "-2.966593137236586",
+      "Longitude": "104.7427437337285"
+    },
+    "20 Ilir IV": {
+      "Latitude": "-2.9575726273536134",
+      "Longitude": "104.73334477989425"
+    },
+    "Kepandean Baru": {
+      "Latitude": "-2.976739251420284",
+      "Longitude": "104.76109819174684"
+    },
+    "Sei Pangeran": {
+      "Latitude": "-2.9769416384084906",
+      "Longitude": "104.75048131514478"
+    }
+  },
+  "Ilir Timur II": {
+    "1 Ilir": {
+      "Latitude": "-2.9805415914889153",
+      "Longitude": "104.79148666429143"
+    },
+    "2 Ilir": {
+      "Latitude": "-2.9594955626161834",
+      "Longitude": "104.78512336977622"
+    },
+    "3 Ilir": {
+      "Latitude": "-2.9771470024193007",
+      "Longitude": "104.78410724059614"
+    },
+    "5 Ilir": {
+      "Latitude": "-2.966065750360684",
+      "Longitude": "104.777162352468622"
+    },
+    "Lawang Kidul": {
+      "Latitude": "-2.9773324388321214",
+      "Longitude": "104.77664775317464"
+    },
+    "Sungai Buah": {
+      "Latitude": "-2.9708500646949716",
+      "Longitude": "104.79106650278794"
+    }
+  },
+  "Ilir Timur III": {
+    "8 Ilir": {
+      "Latitude": "-2.9507402789011934",
+      "Longitude": "104.76402150353891"
+    },
+    "9 Ilir": {
+      "Latitude": "-2.9708316206298377",
+      "Longitude": "104.7638777162831"
+    },
+    "10 Ilir": {
+      "Latitude": "-2.9828951703288027",
+      "Longitude": "104.76918968866522"
+    },
+    "11 Ilir": {
+      "Latitude": "-2.9808534902735175",
+      "Longitude": "104.7687779347196"
+    },
+    "Duku": {
+      "Latitude": "-2.964326214291148",
+      "Longitude": "104.77088605649232"
+    },
+    "Kuto Batu": {
+      "Latitude": "-2.977827908397188",
+      "Longitude": "104.77090960485987"
+    }
+  },
+  "Jakabaring": {
+    "8 Ulu": {
+      "Latitude": "-3.009335757457549",
+      "Longitude": "104.77617831587776"
+    },
+    "9/10 Ulu": {
+      "Latitude": "-2.9957812826127963",
+      "Longitude": "104.76962553472407"
+    },
+    "15 Ulu": {
+      "Latitude": "-3.0245422373928363",
+      "Longitude": "104.77764891180556"
+    },
+    "Silaberanti": {
+      "Latitude": "-3.008906566104173",
+      "Longitude": "104.78382014806095"
+    },
+    "Tuan Kentang": {
+      "Latitude": "-3.016704084431524",
+      "Longitude": "104.75619959489927"
+    }
+  },
+  "Kalidoni": {
+    "Bukit Sangkal": {
+      "Latitude": "-2.9424181406727",
+      "Longitude": "104.7811343701602"
+    },
+    "Kalidoni": {
+      "Latitude": "-2.9584661177590448",
+      "Longitude": "104.80052030741098"
+    },
+    "Sei Lais": {
+      "Latitude": "-2.974020384744847",
+      "Longitude": "104.83742449442519"
+    },
+    "Sei Selayur": {
+      "Latitude": "-2.9741889887352784",
+      "Longitude": "104.80615025561144"
+    },
+    "Sei Selincah": {
+      "Latitude": "-2.9620830469197443",
+      "Longitude": "104.82902164063518"
+    }
+  },
+  "Kemuning": {
+    "20 Ilir II": {
+      "Latitude": "-2.9566973540524657",
+      "Longitude": "104.75528701411974"
+    },
+    "Ario Kemuning": {
+      "Latitude": "-2.954735696493998",
+      "Longitude": "104.74006319329561"
+    },
+    "Pahlawan": {
+      "Latitude": "-2.960526178469536",
+      "Longitude": "104.74684106084453"
+    },
+    "Pipa Reja": {
+      "Latitude": "-2.943888265690731",
+      "Longitude": "104.75413036110922"
+    },
+    "Sekip Jaya": {
+      "Latitude": "-2.9653909669347343",
+      "Longitude": "104.75576139262307"
+    },
+    "Talang Aman": {
+      "Latitude": "-2.950356902755729",
+      "Longitude": "104.74748864514845"
+    }
+  },
+  "Kertapati": {
+    "Karya Jaya": {
+      "Latitude": "-3.055385127513375",
+      "Longitude": "104.7228630817309"
+    },
+    "Kemang Agung": {
+      "Latitude": "-3.034431051253108",
+      "Longitude": "104.74485606972792"
+    },
+    "Kemas Rindo": {
+      "Latitude": "-3.0322616796435824",
+      "Longitude": "104.7575740765543"
+    },
+    "Keramasan": {
+      "Latitude": "-3.028180033288052",
+      "Longitude": "104.70880513975084"
+    },
+    "Kertapati": {
+      "Latitude": "-3.0209828102296683",
+      "Longitude": "104.7483493176037"
+    },
+    "Ogan Baru": {
+      "Latitude": "-3.0259725853327097",
+      "Longitude": "104.76235289636634"
+    }
+  },
+  "Plaju": {
+    "Bagus Kuning": {
+      "Latitude": "-2.9927209345799923",
+      "Longitude": "104.80836546795081"
+    },
+    "Komperta": {
+      "Latitude": "-2.999251684958253",
+      "Longitude": "104.8255518463896"
+    },
+    "Plaju Darat": {
+      "Latitude": "-3.0251405401926945",
+      "Longitude": "104.80422302012704"
+    },
+    "Plaju Ilir": {
+      "Latitude": "-2.9987221516251736",
+      "Longitude": "104.81723918437115"
+    },
+    "Plaju Ulu": {
+      "Latitude": "-2.999929238393179",
+      "Longitude": "104.80896552517532"
+    },
+    "Talang Bubuk": {
+      "Latitude": "-3.0073761608234406,",
+      "Longitude": "104.81116671372308"
+    },
+    "Talang Putri": {
+      "Latitude": "-3.0207913310769214",
+      "Longitude": "104.81997562482246"
+    }
+  },
+  "Sako": {
+    "Sako": {
+      "Latitude": "-2.9239629824585904",
+      "Longitude": "104.79121921767"
+    },
+    "Sako Baru": {
+      "Latitude": "-2.9137079176638707",
+      "Longitude": "104.7894892021003"
+    },
+    "Sialang": {
+      "Latitude": "-2.9340220040357536",
+      "Longitude": "104.7856354793143"
+    },
+    "Sukamaju": {
+      "Latitude": "-2.9238828703339266",
+      "Longitude": "104.76769432160728"
+    }
+  },
+  "Seberang Ulu I": {
+    "1 Ulu": {
+      "Latitude": "-3.01244633950634",
+      "Longitude": "104.75254277702408"
+    },
+    "2 Ulu": {
+      "Latitude": "-3.0098927220648193",
+      "Longitude": "104.75430828346731"
+    },
+    "3-4 Ulu": {
+      "Latitude": "-3.006608966141741",
+      "Longitude": "104.75901490094697"
+    },
+    "5 Ulu": {
+      "Latitude": "-3.008002241868951",
+      "Longitude": "104.76652084436955"
+    },
+    "7 Ulu": {
+      "Latitude": "-2.999742120958757",
+      "Longitude": "104.76679430866295"
+    }
+  },
+  "Seberang Ulu II": {
+    "11 Ulu": {
+      "Latitude": "-2.9935273569697216",
+      "Longitude": "104.7716420743638"
+    },
+    "12 Ulu": {
+      "Latitude": "-2.9907467429450634",
+      "Longitude": "104.77115070001173"
+    },
+    "13 Ulu": {
+      "Latitude": "-2.991984634897392",
+      "Longitude": "104.77600202526503"
+    },
+    "14 Ulu": {
+      "Latitude": "-2.9895178235174313",
+      "Longitude": "104.78021373084658"
+    },
+    "16 Ulu": {
+      "Latitude": "-2.998169609807988",
+      "Longitude": "104.79130919378491"
+    },
+    "Sentosa": {
+      "Latitude": "-3.0025610872297506",
+      "Longitude": "104.8019814897338"
+    },
+    "Tangga Takat": {
+      "Latitude": "-2.9879719889009237",
+      "Longitude": "104.79221337928914"
+    }
+  },
+  "Sematang Borang": {
+    "Karya Mulya": {
+      "Latitude": "-2.9395731448185956",
+      "Longitude": "104.84458189689218"
+    },
+    "Lebong Gajah": {
+      "Latitude": "-2.938120096522752",
+      "Longitude": "104.79795730705638"
+    },
+    "Srimulyo": {
+      "Latitude": "-2.9453275640595393",
+      "Longitude": "104.8074869054189"
+    },
+    "Suka Mulya": {
+      "Latitude": "-2.94543029933331",
+      "Longitude": "104.82870582719875"
+    }
+  },
+  "Sukarami": {
+    "Kebun Bunga": {
+      "Latitude": "-2.9089975273142556",
+      "Longitude": "104.72065150000162"
+    },
+    "Suka Bangun": {
+      "Latitude": "-2.943803670495825",
+      "Longitude": "104.73801505298974"
+    },
+    "Sukarami": {
+      "Latitude": "-2.9294617078565466",
+      "Longitude": "104.72710571910721"
+    },
+    "Sukajaya": {
+      "Latitude": "-2.9244311008638846",
+      "Longitude": "104.7448080239439"
+    },
+    "Sukodadi": {
+      "Latitude": "-2.9060248068518035",
+      "Longitude": "104.6903013688621"
+    },
+    "Talang Betutu": {
+      "Latitude": "-2.882416148923866",
+      "Longitude": "104.68980323720336"
+    },
+    "Talang Jambe": {
+      "Latitude": "-2.88393053571896",
+      "Longitude": "104.7141365757609"
+    }
+  }
+}
